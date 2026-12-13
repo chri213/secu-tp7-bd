@@ -1,0 +1,129 @@
+/* Conteneur : tableau centré + police Calibri en premier choix (TP slide 10) */
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    width: 80%;
+    margin: 30px auto;
+    padding: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #007bbd;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Classes de colonnes (TP slide 9) */
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 70px;
+}
+
+button {
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+/* Espace résumé : fond gris, nombre de lignes à gauche, total à droite (TP slide 34) */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #444;
+}
+
+#container_summary p {
+    margin: 8px 0;
+}
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+}
+
+.form_label {
+    margin-right: 5px;
+    padding: 6px 0; 
+    font-size: 14px;  
+}
+
+.form_field {
+    padding: 6px 8px; 
+    font-size: 14px;
+}
+
+button {
+    padding: 6px 12px;
+}
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    text-align: right;
+    margin-top: 10px;
+      
+    .btn_consol {
+        background-color: #d1771cfe;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        margin-right: 10px;
+        cursor: pointer;
+
+         
+    }
+    .btn_del {
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+
+     .btn_upd {
+        background-color: black;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+     
+}
+.btn_add {
+        background-color: green;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        margin-right: 10px;
+        margin-bottom: 10px;
+        cursor: pointer;
+    }
+   
